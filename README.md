@@ -88,8 +88,12 @@ Future University in Egypt · 2026
 Specialization: Information Systems  
 Graduation project grade: Excellent
 
-## Certifications
+## Training & Certifications
 
+- **Data Analysis Training** — AITB · July 6 – August 14, 2025 · 50 training hours
+  - Practical training and hands-on exercises in data analysis.
+- **Create a Financial Statement using Microsoft Excel** — Coursera · June 3, 2026
+- **Finding, Sorting, & Filtering Data in Microsoft Excel** — Coursera · June 3, 2026
 - Generative AI for HR Tasks — ITI / Mahara-Tech · Jun 2026
 - Applied AI for Healthcare — ITI / Mahara-Tech · Jun 2026
 - Learning Kotlin for Android — ITI / Mahara-Tech · Jun 2026
@@ -97,7 +101,6 @@ Graduation project grade: Excellent
 - Odoo Software Development — Odoo · May 2026
 - EF SET English Certificate — C1 Advanced · Jun 2026
 - Cloud Computing — Huawei · Jan 2026
-- Data Analysis Professional — AITB · Aug 2025
 
 ## Core Competencies
 
