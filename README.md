@@ -90,17 +90,24 @@ Graduation project grade: Excellent
 
 ## Training & Certifications
 
+Listed in order of relevance to my current backend and software-development career focus.
+
+**Software Development & Cloud**
+- **Odoo Software Development** — Odoo · May 2026
+- **Cloud Computing** — Huawei · January 2026
+- **Learning Kotlin for Android** — ITI / Mahara-Tech · June 2026
+- **Build a Website – WordPress** — Coursera · June 2026
+
+**Data & AI**
 - **Data Analysis Training** — AITB · July 6 – August 14, 2025 · 50 training hours
   - Practical training and hands-on exercises in data analysis.
+- **Applied AI for Healthcare** — ITI / Mahara-Tech · June 2026
+- **Generative AI for HR Tasks** — ITI / Mahara-Tech · June 2026
 - **Create a Financial Statement using Microsoft Excel** — Coursera · June 3, 2026
 - **Finding, Sorting, & Filtering Data in Microsoft Excel** — Coursera · June 3, 2026
-- Generative AI for HR Tasks — ITI / Mahara-Tech · Jun 2026
-- Applied AI for Healthcare — ITI / Mahara-Tech · Jun 2026
-- Learning Kotlin for Android — ITI / Mahara-Tech · Jun 2026
-- Build a Website – WordPress — Coursera · Jun 2026
-- Odoo Software Development — Odoo · May 2026
-- EF SET English Certificate — C1 Advanced · Jun 2026
-- Cloud Computing — Huawei · Jan 2026
+
+**English**
+- **EF SET English Certificate** — C1 Advanced · June 2026
 
 ## Core Competencies
 
