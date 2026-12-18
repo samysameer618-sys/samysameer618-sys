@@ -2,7 +2,7 @@
 
 ### Junior Backend Developer | Software Developer
 
-I am a Computer and Information Systems graduate from Future University in Egypt, interested in building backend services and practical software applications. My project work spans backend development, cross-platform mobile applications, healthcare support solutions, and data analytics.
+I am a Computer and Information Systems graduate from Future University in Egypt. My project work includes backend-focused applications, a Flutter graduation project, web applications, and data analytics dashboards.
 
 - 🎯 **Career focus:** Backend Development → Software Development → Mobile Development
 - 🧱 **Backend interests:** Node.js, TypeScript, NestJS, REST APIs, PostgreSQL, and Prisma
@@ -17,7 +17,7 @@ I am a Computer and Information Systems graduate from Future University in Egypt
 - ASP.NET, Java Swing, web and desktop applications
 
 **Mobile Development**
-- Flutter, Dart, state management, responsive UI, Flutter animations
+- Flutter, Dart, state management
 - Firebase
 
 **Data Analytics & Machine Learning**
@@ -40,37 +40,37 @@ A work-in-progress restaurant operations application with a backend built using 
 
 [View BranchOS](https://github.com/samysameer618-sys/BranchOS)
 
-### 2. E-Assist — Graduation Project | Emergency & Healthcare Support App
-A Flutter application designed to connect people with emergency assistance, hospital support, blood donation, and charitable aid.
+### 2. E-Assist — Graduation Project | Emergency & Community Assistance App
+A Flutter graduation project focused on emergency requests, donor support, blood-donation workflows, and location-aware assistance.
 
-- Emergency and assistance request workflows.
-- Hospital-related support and blood donation workflows.
-- Charitable donations and community-aid requests.
-- Map and location features to identify where assistance is requested.
-- A generative AI feature scoped to medical-domain assistance.
+- Requester and donor experiences, including emergency request screens and donor dashboards.
+- Map interface with GPS location and emergency markers sourced from Firestore.
+- Firebase Authentication, Firestore, and Storage integration.
+- Gemini-based AI assistant integration with a local fallback; the Gemini key is currently a placeholder.
+- English, Arabic, French, and German localization.
 
-**Stack:** Flutter, Dart, Firebase Authentication, Cloud Firestore, Firebase Storage, Google Maps, geolocation, Provider, and Google Generative AI.
+**Stack:** Flutter, Dart, Firebase, Google Maps/location packages, Provider, Google Generative AI.
 
-**Project note:** The medical AI feature is an application feature, not a substitute for professional medical diagnosis or emergency services.
+**Status:** Academic prototype. Some role screens are presentation-level placeholders, and the repository still needs dependency, analysis, and runtime validation. It is not a production emergency or medical service.
 
 [View E-Assist source code](https://github.com/samysameer618-sys/first_app)
 
 ### 3. Campus Event Board — Web Application
-A web project with event browsing, login and signup pages, a dashboard, and event details.
+A web project with event browsing, login and signup pages, a dashboard, and event details. The populated source repository is named Samy-new.
 
-[View Campus Event Board](https://github.com/samysameer618-sys/Campus-Event-Board)
+[View Campus Event Board](https://github.com/samysameer618-sys/Samy-new)
 
 ### 4. Hotel Analytics Dashboard — Data Analytics
-A Streamlit dashboard for exploring hotel booking data, with data cleaning and visualizations to inspect booking trends and patterns.
+A Streamlit dashboard for exploring hotel booking data, with filters and visualizations for booking patterns, country-level ADR, market segments, and correlations.
 
-**Stack:** Python, Streamlit, Pandas, Plotly, Seaborn.
+**Stack:** Python, Streamlit, Pandas, Plotly, Seaborn, Matplotlib.
 
 [View Hotel Analytics Dashboard](https://github.com/samysameer618-sys/-Analytics-Dashboard)
 
 ### 5. Hotel Monitoring Dashboard — Data Analytics
-An interactive dashboard with filters and visualizations for exploring hotel booking data, including revenue trends and country-level analysis.
+A Streamlit project for exploring hotel booking data with filters and visualizations. The current implementation still needs path, authentication, and metric corrections before it can be presented as a finished dashboard.
 
-**Stack:** Python, Streamlit, Plotly, Pandas, Matplotlib.
+**Stack:** Python, Streamlit, Pandas, Plotly, Seaborn, Matplotlib.
 
 [View Hotel Monitoring Dashboard](https://github.com/samysameer618-sys/Hotel_app)
 
