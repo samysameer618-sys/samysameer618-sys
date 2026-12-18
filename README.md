@@ -2,7 +2,7 @@
 
 ### Junior Backend Developer | Software Developer
 
-I am a Computer and Information Systems graduate from Future University in Egypt, interested in building backend services and practical software applications. My project work spans backend development, cross-platform mobile applications, and data analytics.
+I am a Computer and Information Systems graduate from Future University in Egypt, interested in building backend services and practical software applications. My project work spans backend development, cross-platform mobile applications, healthcare support solutions, and data analytics.
 
 - 🎯 **Career focus:** Backend Development → Software Development → Mobile Development
 - 🧱 **Backend interests:** Node.js, TypeScript, NestJS, REST APIs, PostgreSQL, and Prisma
@@ -40,36 +40,46 @@ A work-in-progress restaurant operations application with a backend built using 
 
 [View BranchOS](https://github.com/samysameer618-sys/BranchOS)
 
-### 2. Campus Event Board — Web Application
+### 2. E-Assist — Graduation Project | Emergency & Healthcare Support App
+A Flutter application designed to connect people with emergency assistance, hospital support, blood donation, and charitable aid.
+
+- Emergency and assistance request workflows.
+- Hospital-related support and blood donation workflows.
+- Charitable donations and community-aid requests.
+- Map and location features to identify where assistance is requested.
+- A generative AI feature scoped to medical-domain assistance.
+
+**Stack:** Flutter, Dart, Firebase Authentication, Cloud Firestore, Firebase Storage, Google Maps, geolocation, Provider, and Google Generative AI.
+
+**Project note:** The medical AI feature is an application feature, not a substitute for professional medical diagnosis or emergency services.
+
+[View E-Assist source code](https://github.com/samysameer618-sys/first_app)
+
+### 3. Campus Event Board — Web Application
 A web project with event browsing, login and signup pages, a dashboard, and event details.
 
 [View Campus Event Board](https://github.com/samysameer618-sys/Campus-Event-Board)
 
-### 3. Hotel Analytics Dashboard — Data Analytics
+### 4. Hotel Analytics Dashboard — Data Analytics
 A Streamlit dashboard for exploring hotel booking data, with data cleaning and visualizations to inspect booking trends and patterns.
 
 **Stack:** Python, Streamlit, Pandas, Plotly, Seaborn.
 
 [View Hotel Analytics Dashboard](https://github.com/samysameer618-sys/-Analytics-Dashboard)
 
-### 4. Hotel Monitoring Dashboard — Data Analytics
+### 5. Hotel Monitoring Dashboard — Data Analytics
 An interactive dashboard with filters and visualizations for exploring hotel booking data, including revenue trends and country-level analysis.
 
 **Stack:** Python, Streamlit, Plotly, Pandas, Matplotlib.
 
 [View Hotel Monitoring Dashboard](https://github.com/samysameer618-sys/Hotel_app)
 
-### 5. Sleep Health Analytics Dashboard — Data Analytics
+### 6. Sleep Health Analytics Dashboard — Data Analytics
 A Streamlit dashboard exploring relationships between sleep quality, lifestyle factors, and health indicators.
 
 **Stack:** Python, Streamlit, Pandas, NumPy, Seaborn, Plotly.
 
 [View Sleep Health Analytics Dashboard](https://github.com/samysameer618-sys/semsem12)
-
-### 6. E-Assist — Mobile Application
-A Flutter mobile application project focused on donation and emergency aid workflows, using Firebase services.
-
-[View E-Assist](https://github.com/samysameer618-sys/first_app)
 
 ## Education
 
@@ -80,6 +90,7 @@ Graduation project grade: Excellent
 
 ## Certifications
 
+- Generative AI for HR Tasks — ITI / Mahara-Tech · Jun 2026
 - Applied AI for Healthcare — ITI / Mahara-Tech · Jun 2026
 - Learning Kotlin for Android — ITI / Mahara-Tech · Jun 2026
 - Build a Website – WordPress — Coursera · Jun 2026
